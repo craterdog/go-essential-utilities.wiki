@@ -7,14 +7,14 @@ slot the `Iterator[Value]` has access to the _previous_ value and _next_ value
 in the array (assuming they exist). The slot at the start of the collection has
 no previous value, and the slot at the end of the collection has no next value.
 
-![Slots](https://raw.githubusercontent.com/wiki/craterdog/go-missing-utilities/docs/images/Slots.jpg)
+![Slots](https://raw.githubusercontent.com/wiki/craterdog/go-essential-utilities/docs/images/Slots.jpg)
 
 Each slot can be assigned a numeric label that specifies the number of values
 that appear in the array prior to that particular slot. The label for the
 slot before the first value in the array is always 0. The label after the last
 value in the array is assigned the number of values in the array.
 
-![Empty](https://raw.githubusercontent.com/wiki/craterdog/go-missing-utilities/docs/images/Empty.jpg)
+![Empty](https://raw.githubusercontent.com/wiki/craterdog/go-essential-utilities/docs/images/Empty.jpg)
 
 For an empty array, both the starting and ending slots are assigned a label
 of 0 since _neither_ slot has any values appearing before it in the array.
@@ -28,7 +28,7 @@ package main
 
 import (
 	fmt "fmt"
-	uti "github.com/craterdog/go-missing-utilities/v8"
+	uti "github.com/craterdog/go-essential-utilities/v8"
 )
 
 func main() {

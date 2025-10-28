@@ -9,8 +9,6 @@ used to control the processing of events.
 This example shows a state machine consisting of three (valid) states with three
 event types, showing the possible state transitions caused by each event.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-essential-utilities/docs/images/ControllerClassModel.jpg)
-
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the use
 of controller agents.
