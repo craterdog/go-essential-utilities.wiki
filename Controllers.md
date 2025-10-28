@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDog.png" width="30%">
+[<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ### Overview
 A controller is an object that implements a finite state machine that can be

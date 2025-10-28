@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDog.png" width="30%">
+[<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ### Overview
 An iterator is an object that operates on an array of values. It has a ratchet
