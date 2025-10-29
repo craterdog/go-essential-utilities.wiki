@@ -46,4 +46,4 @@ func main() {
 	fmt.Printf("Bytes: %v\n\n", bytes)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/MwJnVuT99Vp)
+[Try it out in the Go Playground...](https://go.dev/play/p/-B2w6xhqv6N)

@@ -76,4 +76,4 @@ The array values in reverse order:
     value: foo
 
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/7QYnzLvvIS3)
+[Try it out in the Go Playground...](https://go.dev/play/p/bQUcjp8qdKV)

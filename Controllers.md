@@ -22,17 +22,17 @@ import (
 )
 
 const (
-	invalid uti.State = iota
-	available
-	processing
-	completed
+	invalid    uti.State = "invalid"
+	available  uti.State = "available"
+	processing uti.State = "processing"
+	completed  uti.State = "completed"
 )
 
 const (
-	none uti.Event = iota
-	message
-	result
-	reset
+	none    uti.Event = "none"
+	message uti.Event = "message"
+	result  uti.Event = "result"
+	reset   uti.Event = "reset"
 )
 
 func main() {
@@ -47,7 +47,7 @@ func main() {
 	}
 
 	// Create a new controller using the events and transitions.
-	var controller = uti.Controller(events, transitions)
+	var controller = uti.Controller(events, transitions, available)
 
 	// Process various events.
 	fmt.Println("Initial state:", controller.GetState())
@@ -56,3 +56,4 @@ func main() {
 	fmt.Println("Processing 'reset' event transitions to state:", controller.ProcessEvent(reset))
 }
 ```
+[Try it out in the Go Playground...](https://go.dev/play/p/qd_LLiHzjEf)

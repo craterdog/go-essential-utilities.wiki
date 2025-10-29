@@ -39,4 +39,4 @@ func main() {
 	fmt.Printf("Random Bytes: %v\n", bytes)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/u_pwpQG4ELD)
+[Try it out in the Go Playground...](https://go.dev/play/p/rXCyEv-kObD)

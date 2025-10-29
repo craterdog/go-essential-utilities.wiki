@@ -48,4 +48,4 @@ func main() {
 	fmt.Printf("The combined maps are %s\n", uti.Format(m3))
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/-TVSXaKsIJ5)
+[Try it out in the Go Playground...](https://go.dev/play/p/jfuR9TNYX_X)

@@ -88,4 +88,4 @@ func main() {
 	)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/TICnKDa2dym)
+[Try it out in the Go Playground...](https://go.dev/play/p/4ZMnzo078tp)

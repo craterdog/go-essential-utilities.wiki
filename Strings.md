@@ -110,4 +110,4 @@ func main() {
 	fmt.Printf("The template filled in with 'string: %s\n", result)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/P-MLFCxBm-S)
+[Try it out in the Go Playground...](https://go.dev/play/p/aueD5UtPo9t)
