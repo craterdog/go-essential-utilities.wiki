@@ -61,19 +61,4 @@ func main() {
 	fmt.Println()
 }
 ```
-The resulting output is:
-```
-The array values in order:
-    value: foo
-    value: bar
-    value: baz
-
-The second value in the array is: bar
-
-The array values in reverse order:
-    value: baz
-    value: bar
-    value: foo
-
-```
 [Try it out in the Go Playground...](https://go.dev/play/p/bQUcjp8qdKV)
